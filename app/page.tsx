@@ -33,7 +33,7 @@ export default function Home() {
       <main id="main-content" tabIndex={-1}>
         <header id="top" className="intro">
           <p className="eyebrow">Portfolio</p>
-          <h1>Moses Ajila</h1>
+          <h1>MOSES AJILA</h1>
           <p className="intro__role">Product developer</p>
         </header>
 

@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { ThemeToggle } from "@/components/ThemeToggle";
 import type { NavigationItem } from "@/types";
 
 export function SectionNav({
@@ -61,23 +62,26 @@ export function SectionNav({
 
   return (
     <nav className="section-nav" aria-label="Portfolio sections">
-      <ul className="section-nav__list" data-count={items.length}>
-        {items.map((item) => (
-          <li key={item.id}>
-            <a
-              className="section-nav__link"
-              href={`${linkToHome ? "/" : ""}#${item.id}`}
-              aria-current={activeSection === item.id ? "location" : undefined}
-              onClick={() => {
-                if (!linkToHome) setActiveSection(item.id);
-              }}
-            >
-              <span>{item.label}</span>
-              <span className="section-nav__marker" aria-hidden="true" />
-            </a>
-          </li>
-        ))}
-      </ul>
+      <div className="section-nav__inner">
+        <ul className="section-nav__list" data-count={items.length}>
+          {items.map((item) => (
+            <li key={item.id}>
+              <a
+                className="section-nav__link"
+                href={`${linkToHome ? "/" : ""}#${item.id}`}
+                aria-current={activeSection === item.id ? "location" : undefined}
+                onClick={() => {
+                  if (!linkToHome) setActiveSection(item.id);
+                }}
+              >
+                <span>{item.label}</span>
+                <span className="section-nav__marker" aria-hidden="true" />
+              </a>
+            </li>
+          ))}
+        </ul>
+        <ThemeToggle />
+      </div>
     </nav>
   );
 }

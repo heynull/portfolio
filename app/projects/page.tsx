@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ProjectsList } from "@/components/ProjectsSection";
 import { SectionNav } from "@/components/SectionNav";
+import { SiteFooter } from "@/components/SiteFooter";
 import { experiences, projects } from "@/lib/portfolio";
 import { getPortfolioNavigation } from "@/lib/navigation";
 import { getWritingEntries } from "@/lib/writing";
@@ -29,6 +30,7 @@ export default function ProjectsPage() {
         </header>
         <ProjectsList entries={projects} />
       </main>
+      <SiteFooter topHref="#main-content" />
     </>
   );
 }

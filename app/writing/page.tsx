@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SectionNav } from "@/components/SectionNav";
+import { SiteFooter } from "@/components/SiteFooter";
 import { WritingList } from "@/components/WritingSection";
 import { experiences } from "@/lib/portfolio";
 import { getPortfolioNavigation } from "@/lib/navigation";
@@ -30,6 +31,7 @@ export default function WritingPage() {
         </header>
         <WritingList entries={writing} />
       </main>
+      <SiteFooter topHref="#main-content" />
     </>
   );
 }

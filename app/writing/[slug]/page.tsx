@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import Markdown from "react-markdown";
 import { SectionNav } from "@/components/SectionNav";
+import { SiteFooter } from "@/components/SiteFooter";
 import { experiences } from "@/lib/portfolio";
 import { getPortfolioNavigation } from "@/lib/navigation";
 import { getWritingEntries, getWritingEntry } from "@/lib/writing";
@@ -73,6 +74,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
         </div>
         </article>
       </main>
+      <SiteFooter topHref="#main-content" />
     </>
   );
 }

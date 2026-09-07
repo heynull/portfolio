@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ExperiencesList } from "@/components/ExperiencesSection";
 import { SectionNav } from "@/components/SectionNav";
+import { SiteFooter } from "@/components/SiteFooter";
 import { experiences } from "@/lib/portfolio";
 import { getPortfolioNavigation } from "@/lib/navigation";
 import { getWritingEntries } from "@/lib/writing";
@@ -29,6 +30,7 @@ export default function ExperiencesPage() {
         </header>
         <ExperiencesList entries={experiences} />
       </main>
+      <SiteFooter topHref="#main-content" />
     </>
   );
 }
