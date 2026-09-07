@@ -914,7 +914,7 @@ a.project__link:active {
   }
 
   .section-nav__inner {
-    width: min(100% - 0.8rem, var(--content-width));
+    width: min(100% - 1.5rem, var(--content-width));
     display: grid;
     grid-template-columns: minmax(0, 1fr) 2.4rem;
     align-items: center;
@@ -925,9 +925,10 @@ a.project__link:active {
   .section-nav__list {
     width: 100%;
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 0;
-    padding: 0.3rem 0;
+    grid-template-columns: repeat(3, auto);
+    justify-content: space-between;
+    column-gap: 0.25rem;
+    padding: 0.35rem 0;
   }
 
   .section-nav__list[data-count="4"] {
@@ -935,12 +936,13 @@ a.project__link:active {
   }
 
   .section-nav__link {
-    min-height: 2.5rem;
+    min-height: 2.75rem;
     display: flex;
     justify-content: center;
-    padding-inline: 0.2rem;
-    font-size: clamp(0.66rem, 2.55vw, 0.75rem);
-    letter-spacing: 0.02em;
+    padding-inline: 0;
+    font-size: 0.875rem;
+    font-weight: 700;
+    letter-spacing: 0;
     text-align: center;
   }
 
@@ -962,7 +964,126 @@ a.project__link:active {
   }
 }
 
+@media (max-width: 640px) {
+  :root {
+    --muted: #35342f;
+    --faint: #5c5952;
+  }
+
+  :root[data-theme="dark"] {
+    --muted: #e0d9ce;
+    --faint: #bdb5a9;
+  }
+
+  .eyebrow,
+  .section-index {
+    font-size: 0.875rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+  }
+
+  .intro h1 {
+    font-size: clamp(2.5rem, 0.785rem + 8.57vw, 3rem);
+    font-weight: 700;
+    letter-spacing: -0.04em;
+  }
+
+  .intro__role {
+    font-size: 1.1875rem;
+    font-weight: 400;
+    line-height: 1.5;
+    letter-spacing: -0.01em;
+  }
+
+  .section-heading {
+    margin-bottom: 2.5rem;
+  }
+
+  .section-heading h2 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    line-height: 1.18;
+  }
+
+  .section-heading p {
+    margin-top: 0.45rem;
+    font-size: 1.1875rem;
+    line-height: 1.5;
+  }
+
+  .work-entry h3,
+  .project h3,
+  .experience h3,
+  .writing-list__title {
+    font-size: 1.4375rem;
+    font-weight: 700;
+    line-height: 1.35;
+  }
+
+  .reading-list strong {
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 1.4;
+  }
+
+  .work-entry p,
+  .project__body p,
+  .experience__body > p:last-child,
+  .writing-list > li > p {
+    font-size: 1.1875rem;
+    font-weight: 400;
+    line-height: 1.62;
+  }
+
+  .arrow-link,
+  .archive-link {
+    font-size: 1rem;
+  }
+
+  .experience__meta {
+    font-size: 0.875rem !important;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+  }
+
+  .experience__place {
+    font-size: 1rem !important;
+    font-weight: 700;
+  }
+
+  .writing-list__meta,
+  .writing-list__number,
+  .reading-list__number {
+    font-size: 0.875rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+  }
+
+  .reading-list small {
+    font-size: 0.9375rem;
+    line-height: 1.5;
+  }
+
+  .site-footer__label {
+    font-size: 0.875rem;
+  }
+
+  .site-footer__base {
+    font-size: 0.8125rem;
+  }
+
+  .site-footer__elsewhere a {
+    font-size: 1rem;
+  }
+
+  .site-footer__wordmark {
+    color: color-mix(in srgb, var(--ink) 12%, transparent);
+    font-weight: 700;
+  }
+}
+
 @media (max-width: 599px) {
+
   .section-heading {
     grid-template-columns: 2.3rem minmax(0, 1fr);
   }
@@ -970,7 +1091,7 @@ a.project__link:active {
   .work-entry,
   .experience {
     grid-template-columns: 1fr;
-    gap: 0.7rem;
+    gap: 1rem;
   }
 
   .arrow-link {
@@ -979,7 +1100,7 @@ a.project__link:active {
 
   .project-grid {
     grid-template-columns: 1fr;
-    gap: 2.75rem;
+    gap: 3.25rem;
   }
 
   .writing-list__row {
