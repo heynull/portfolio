@@ -27,7 +27,7 @@
   --gutter: clamp(1.15rem, 4vw, 3rem);
 }
 
-html[data-theme="dark"] {
+:root[data-theme="dark"] {
   color-scheme: dark;
   --paper: #181713;
   --paper-solid: #201f1b;
@@ -121,8 +121,7 @@ a:focus-visible {
   transform: translateY(0);
 }
 
-main,
-.site-footer {
+main {
   width: min(100% - (var(--gutter) * 2), var(--content-width));
   margin-inline: auto;
 }
@@ -688,9 +687,12 @@ a.project__link:active {
   padding-block: clamp(4.5rem, 7vw, 6rem) 0;
   border-top: 1px solid var(--rule);
   background: var(--paper);
-  box-shadow: 0 0 0 100vmax var(--paper);
   color: var(--ink);
-  clip-path: inset(0 -100vmax);
+}
+
+.site-footer > * {
+  width: min(100% - (var(--gutter) * 2), var(--content-width));
+  margin-inline: auto;
 }
 
 .site-footer__invitation {
