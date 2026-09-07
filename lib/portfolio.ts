@@ -5,6 +5,14 @@ import type {
   WorkEntry,
 } from "@/types";
 
+export const capabilities = [
+  "PRODUCT ENGINEER",
+  "FRONTEND ENGINEERING",
+  "AI-ASSISTED DEVELOPMENT",
+  "PRODUCT MANAGEMENT",
+  "AI-NATIVE",
+] as const;
+
 export const work: WorkEntry[] = [
   {
     title: "Fiysam Energy",

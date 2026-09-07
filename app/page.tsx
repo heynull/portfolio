@@ -6,6 +6,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { WorkSection } from "@/components/WorkSection";
 import { WritingSection } from "@/components/WritingSection";
 import {
+  capabilities,
   experiences,
   projects,
   recommendedReading,
@@ -34,7 +35,26 @@ export default function Home() {
         <header id="top" className="intro">
           <p className="eyebrow">Portfolio</p>
           <h1>MOSES AJILA</h1>
-          <p className="intro__role">Product developer</p>
+          <p className="intro__role">
+            <span>PRODUCT</span>
+            <span><span aria-hidden="true">—</span> ENGINEER, MANAGER</span>
+            <span><span aria-hidden="true">—</span> AI-NATIVE</span>
+            <span className="intro__availability">
+              <span aria-hidden="true">—</span>
+              <span className="intro__status-dot" aria-hidden="true" />
+              AVAILABLE FOR WORK
+            </span>
+          </p>
+          <p className="intro__summary">
+            I build useful digital products from idea to launch, working across
+            product, engineering, and AI. I care about turning ideas into simple,
+            thoughtful experiences that people can actually use.
+          </p>
+          <ul className="capability-list" aria-label="Capabilities">
+            {capabilities.map((capability) => (
+              <li key={capability}>{capability}</li>
+            ))}
+          </ul>
         </header>
 
         <WorkSection entries={work} />
